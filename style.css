@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: all 500ms ease;
+}
+
+body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+body>* {
+  margin: 5px;
+}
+
+
+#gridContainer {
+  border: 1px solid black;
+  flex-grow: 2;
+  display: flex;
+  flex-wrap: wrap;
+  aspect-ratio: 1 / 1;
+}
+
+.gridCell {
+  aspect-ratio: 1 / 1;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+p,
+span,
+button {
+  font-size: 18px;
+}
+
+h1,
+#currentGridSize {
+  font-weight: bold;
+  color: #1e90ff;
+}
+
+button {
+  outline-color: transparent;
+  color: white;
+  background-color: #1e90ff;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  padding: 4px 8px;
+}
+
+button:hover {
+  border-color: #1e90ff;
+  color: #1e90ff;
+  background-color: transparent;
+}
